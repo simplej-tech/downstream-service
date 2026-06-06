@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: downstream-service
+
+server:
+  port: ${SERVER_PORT:8080}
+
+app:
+  downstream:
+    fail-rate: ${FAIL_RATE:0.0}
+    latency-ms: ${LATENCY_MS:0}
+
+logging:
+  level:
+    com.example.downstreamservice: INFO
